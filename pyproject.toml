@@ -16,7 +16,7 @@ dev = [
     "pytest==9.2.0",
     "pyyaml==6.0.4",
     "ruff==0.17.6",
-    "ty==0.0.113",
+    "ty==0.0.114",
 ]
 
 [project.scripts]
